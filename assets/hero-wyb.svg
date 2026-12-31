@@ -158,7 +158,7 @@
       <text x="-201" y="19.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" font-weight="700" fill="#FDE047">&#8599; nick-portfolio-jade.vercel.app</text>
 
       <rect x="-70" y="0" width="144" height="30" rx="15" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.3" />
-      <text class="meta" x="2" y="19.5" text-anchor="middle">Python &#183; TS &#183; React</text>
+      <text class="meta" x="2" y="19.5" text-anchor="middle">Python &#183; SQL &#183; React</text>
 
       <rect x="86" y="0" width="234" height="30" rx="15" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.3" />
       <text class="meta" x="203" y="19.5" text-anchor="middle">ML &#183; Data &#183; Cloud &#183; Security</text>
