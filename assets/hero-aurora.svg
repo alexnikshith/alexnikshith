@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 232" width="1200" height="232" role="img" aria-label="Nikshith Gurram — B.Tech Computer Science Student at Amrita Vishwa Vidyapeetham">
+  <defs>
+    <radialGradient id="auroraSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="auroraIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="auroraOrchid" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="auroraText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="auroraLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="1" />
+      <stop offset="70%" stop-color="#C084FC" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0" />
+    </linearGradient>
+    <filter id="auroraGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="aLineClip">
+      <rect x="260" y="202" width="680" height="6" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      fill: #7DD3FC;
+    }
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 55px;
+      font-weight: 800;
+      fill: #F1F5F9;
+      letter-spacing: -0.028em;
+    }
+    .role {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 15.5px;
+      font-weight: 500;
+      fill: #A5B4FC;
+      opacity: 0;
+      animation: roleFade 12s infinite;
+    }
+    .r1 { animation-delay: 0s; }
+    .r2 { animation-delay: 3s; }
+    .r3 { animation-delay: 6s; }
+    .r4 { animation-delay: 9s; }
+    .glow1 { animation: drift1 9s ease-in-out infinite alternate; }
+    .glow2 { animation: drift2 11s ease-in-out infinite alternate; }
+    .glow3 { animation: drift3 13s ease-in-out infinite alternate; }
+    .sweep { animation: barRun 4.5s linear infinite; }
+    .tickPulse { animation: blinkSoft 3.2s ease-in-out infinite; }
+    @keyframes drift1 {
+      from { transform: translate(-24px, -6px); }
+      to { transform: translate(24px, 8px); }
+    }
+    @keyframes drift2 {
+      from { transform: translate(0px, 8px); }
+      to { transform: translate(0px, -10px); }
+    }
+    @keyframes drift3 {
+      from { transform: translate(24px, -6px); }
+      to { transform: translate(-24px, 8px); }
+    }
+    @keyframes barRun {
+      0% { transform: translateX(40px); }
+      100% { transform: translateX(960px); }
+    }
+    @keyframes blinkSoft {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes roleFade {
+      0% { opacity: 0; transform: translateY(5px); }
+      6% { opacity: 1; transform: translateY(0px); }
+      21% { opacity: 1; transform: translateY(0px); }
+      27% { opacity: 0; transform: translateY(-5px); }
+      100% { opacity: 0; transform: translateY(-5px); }
+    }
+  </style>
+
+  <!-- Seamless GitHub dark canvas -->
+  <rect width="1200" height="232" fill="#0D1117" />
+
+  <!-- Silky layered aurora glow -->
+  <ellipse class="glow1" cx="430" cy="112" rx="280" ry="105" fill="url(#auroraSky)" />
+  <ellipse class="glow2" cx="600" cy="110" rx="300" ry="110" fill="url(#auroraIndigo)" />
+  <ellipse class="glow3" cx="770" cy="116" rx="280" ry="105" fill="url(#auroraOrchid)" />
+
+  <!-- Minimal corner brackets -->
+  <g stroke="#38BDF8" stroke-width="1.4" fill="none" opacity="0.65" class="tickPulse">
+    <path d="M276,60 L276,44 L292,44" />
+    <path d="M924,162 L924,178 L908,178" />
+  </g>
+  <g stroke="#C084FC" stroke-width="1.4" fill="none" opacity="0.65" class="tickPulse">
+    <path d="M924,60 L924,44 L908,44" />
+    <path d="M276,162 L276,178 L292,178" />
+  </g>
+
+  <!-- Centered Eyebrow -->
+  <text class="eyebrow" x="600" y="62" text-anchor="middle">B.TECH CSE &#183; AMRITA VISHWA VIDYAPEETHAM</text>
+
+  <!-- Name with smooth Sky -> Indigo -> Orchid gradient -->
+  <text class="name" x="600" y="126" text-anchor="middle">
+    Nikshith <tspan fill="url(#auroraText)" filter="url(#auroraGlow)">Gurram</tspan>
+  </text>
+
+  <!-- Rotating Subtitle -->
+  <g transform="translate(600, 166)">
+    <text class="role r1" x="0" y="0" text-anchor="middle">Data Analytics, SQL &amp; Visualization</text>
+    <text class="role r2" x="0" y="0" text-anchor="middle">Applied Machine Learning &amp; Python</text>
+    <text class="role r3" x="0" y="0" text-anchor="middle">Full-Stack Web Applications</text>
+    <text class="role r4" x="0" y="0" text-anchor="middle">Cloud, IoT &amp; Security Utilities</text>
+  </g>
+
+  <!-- Smooth aurora hairline sweep -->
+  <rect x="260" y="204.5" width="680" height="1" fill="#21262D" />
+  <g clip-path="url(#aLineClip)">
+    <rect class="sweep" x="0" y="203.5" width="220" height="3" rx="1.5" fill="url(#auroraLine)" />
+  </g>
+</svg>

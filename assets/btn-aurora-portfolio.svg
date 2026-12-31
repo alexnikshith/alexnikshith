@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="44" viewBox="0 0 168 44" role="img" aria-label="Portfolio">
+  <defs>
+    <linearGradient id="aPGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="aPSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="chamfAP">
+      <polygon points="14,2 166,2 166,30 154,42 2,42 2,14" />
+    </clipPath>
+  </defs>
+  <style>
+    .nudge { animation: upRight 2s ease-in-out infinite alternate; }
+    @keyframes upRight {
+      from { transform: translate(0px, 0px); }
+      to { transform: translate(2.2px, -2.2px); }
+    }
+  </style>
+  <g clip-path="url(#chamfAP)">
+    <rect width="168" height="44" fill="url(#aPGrad)" />
+    <rect x="-70" y="0" width="60" height="44" fill="url(#aPSheen)">
+      <animate attributeName="x" from="-70" to="195" dur="3.5s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="32" cy="22" r="7.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" />
+    <ellipse cx="32" cy="22" rx="3.3" ry="7.5" fill="none" stroke="#FFFFFF" stroke-width="1.4" />
+    <line x1="24.5" y1="22" x2="39.5" y2="22" stroke="#FFFFFF" stroke-width="1.4" />
+    <text x="89" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.02em">Portfolio</text>
+    <g class="nudge">
+      <path d="M135 25.5 L142 18.5 M137 18.5 H142 V23.5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <polygon points="14,2 166,2 166,30 154,42 2,42 2,14" fill="none" stroke="#7DD3FC" stroke-opacity="0.7" stroke-width="1.3" />
+</svg>
