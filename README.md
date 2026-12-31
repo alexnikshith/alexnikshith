@@ -1,19 +1,19 @@
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-light.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-wyb.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" /></a>
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin-wyb.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github-wyb.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email-wyb.svg" height="40" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/alexnikshith?label=followers&color=6366F1&labelColor=F1F5F9&style=flat-square&logo=github&logoColor=0F172A" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/followers/alexnikshith?label=followers&color=FACC15&labelColor=0A0A0A&style=flat-square&logo=github&logoColor=FACC15" alt="GitHub Followers" />
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=alexnikshith&label=profile+views&color=0284C7&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=alexnikshith&label=profile+views&color=FACC15&style=flat-square" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <img src="./assets/divider-light.svg" width="100%" alt="" />
+  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
 </p>
 
 ## About Me
@@ -30,7 +30,7 @@ I'm **Nikshith Gurram**, a **Computer Science student** and **aspiring Data Anal
 | **Contact** | [nikshithgurram2006@gmail.com](mailto:nikshithgurram2006@gmail.com) |
 
 <p align="center">
-  <img src="./assets/divider-light.svg" width="100%" alt="" />
+  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
 </p>
 
 ## Focus Areas
@@ -43,7 +43,7 @@ I'm **Nikshith Gurram**, a **Computer Science student** and **aspiring Data Anal
 | **Cloud, IoT & Automation** | Containerized workflows, cloud/fog architecture exploration, and practical scripting |
 
 <p align="center">
-  <img src="./assets/divider-light.svg" width="100%" alt="" />
+  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
 </p>
 
 ## Tech Stack
@@ -95,7 +95,7 @@ I'm **Nikshith Gurram**, a **Computer Science student** and **aspiring Data Anal
 </table>
 
 <p align="center">
-  <img src="./assets/divider-light.svg" width="100%" alt="" />
+  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
 </p>
 
 ## Featured Projects
@@ -114,25 +114,25 @@ Explore my interactive showcase at **[nick-portfolio-jade.vercel.app](https://ni
 | [**Healthcare IoT Architecture**](https://github.com/alexnikshith/A-cloud-fog-based-architecture-for-iot-applications-dedicated-to-healthcare) | `Java` | Cloud-fog based architecture for IoT applications dedicated to healthcare. |
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio.svg" height="40" alt="Visit Portfolio" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith?tab=repositories"><img src="./assets/btn-github.svg" height="40" alt="Explore All Repositories" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb.svg" height="40" alt="Visit Portfolio" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith?tab=repositories"><img src="./assets/btn-github-wyb.svg" height="40" alt="Explore All Repositories" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/divider-light.svg" width="100%" alt="" />
+  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
 </p>
 
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=default&hide_border=true&background=F8FAFC&ring=4F46E5&fire=0284C7&currStreakLabel=4F46E5&sideLabels=475569&dates=64748B&currStreakNum=0F172A&sideNums=0F172A" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=default&hide_border=false&border=0A0A0A&background=FFFFFF&ring=EAB308&fire=EAB308&currStreakLabel=0A0A0A&sideLabels=404040&dates=525252&currStreakNum=0A0A0A&sideNums=0A0A0A" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&bg_color=F8FAFC&color=334155&line=4F46E5&point=0284C7&area=true&area_color=C7D2FE&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&bg_color=FFFFFF&color=0A0A0A&line=EAB308&point=0A0A0A&area=true&area_color=FEF08A&hide_border=false" width="100%" alt="GitHub Activity Graph" />
 </p>
 
 <p align="center">
-  <img src="./assets/divider-light.svg" width="100%" alt="" />
+  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
 </p>
 
 ## Connect With Me
@@ -142,11 +142,11 @@ Explore my interactive showcase at **[nick-portfolio-jade.vercel.app](https://ni
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin-wyb.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github-wyb.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email-wyb.svg" height="40" alt="Email" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <img src="./assets/footer-light.svg" width="100%" alt="Technology becomes powerful when it solves real-world problems." />
+  <img src="./assets/footer-wyb.svg" width="100%" alt="Technology becomes powerful when it solves real-world problems." />
 </p>
