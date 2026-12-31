@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img" aria-label="Nikshith Gurram — B.Tech Computer Science Student at Amrita Vishwa Vidyapeetham">
+  <defs>
+    <radialGradient id="neonY" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="neonC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="nameNeon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="55%" stop-color="#EAB308" />
+      <stop offset="100%" stop-color="#A3E635" />
+    </linearGradient>
+    <linearGradient id="barNeon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#FDE047" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0" />
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="nLineClip">
+      <rect x="260" y="198" width="680" height="6" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      fill: #22D3EE;
+    }
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 54px;
+      font-weight: 800;
+      fill: #E6EDF3;
+      letter-spacing: -0.025em;
+    }
+    .role {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 15.5px;
+      font-weight: 500;
+      fill: #A5B4C4;
+      opacity: 0;
+      animation: roleFade 12s infinite;
+    }
+    .r1 { animation-delay: 0s; }
+    .r2 { animation-delay: 3s; }
+    .r3 { animation-delay: 6s; }
+    .r4 { animation-delay: 9s; }
+    .glowL { animation: driftL 7s ease-in-out infinite alternate; }
+    .glowR { animation: driftR 8s ease-in-out infinite alternate; }
+    .sweep { animation: barRun 4.2s linear infinite; }
+    .tickPulse { animation: blinkSoft 2.6s ease-in-out infinite; }
+    @keyframes driftL {
+      from { transform: translate(-18px, 0px); }
+      to { transform: translate(18px, -10px); }
+    }
+    @keyframes driftR {
+      from { transform: translate(18px, 0px); }
+      to { transform: translate(-18px, 10px); }
+    }
+    @keyframes barRun {
+      0% { transform: translateX(60px); }
+      100% { transform: translateX(960px); }
+    }
+    @keyframes blinkSoft {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.28; }
+    }
+    @keyframes roleFade {
+      0% { opacity: 0; transform: translateY(5px); }
+      6% { opacity: 1; transform: translateY(0px); }
+      21% { opacity: 1; transform: translateY(0px); }
+      27% { opacity: 0; transform: translateY(-5px); }
+      100% { opacity: 0; transform: translateY(-5px); }
+    }
+  </style>
+
+  <!-- Seamless GitHub dark background -->
+  <rect width="1200" height="226" fill="#0D1117" />
+
+  <!-- Balanced subtle neon yellow + neon cyan ambient halos -->
+  <ellipse class="glowL" cx="460" cy="108" rx="260" ry="95" fill="url(#neonC)" />
+  <ellipse class="glowR" cx="730" cy="112" rx="280" ry="100" fill="url(#neonY)" />
+
+  <!-- Minimal cyber corner brackets framing the centered title -->
+  <g stroke="#22D3EE" stroke-width="1.4" fill="none" opacity="0.55" class="tickPulse">
+    <path d="M276,58 L276,42 L292,42" />
+    <path d="M924,158 L924,174 L908,174" />
+  </g>
+  <g stroke="#FDE047" stroke-width="1.4" fill="none" opacity="0.65" class="tickPulse">
+    <path d="M924,58 L924,42 L908,42" />
+    <path d="M276,158 L276,174 L292,174" />
+  </g>
+
+  <!-- Centered Eyebrow -->
+  <text class="eyebrow" x="600" y="60" text-anchor="middle">B.TECH CSE &#183; AMRITA VISHWA VIDYAPEETHAM</text>
+
+  <!-- Name (soft off-white + refined neon gold-lime gradient with subtle glow) -->
+  <text class="name" x="600" y="122" text-anchor="middle">
+    Nikshith <tspan fill="url(#nameNeon)" filter="url(#softGlow)">Gurram</tspan>
+  </text>
+
+  <!-- Rotating Subtitle -->
+  <g transform="translate(600, 162)">
+    <text class="role r1" x="0" y="0" text-anchor="middle">Data Analytics, SQL &amp; Visualization</text>
+    <text class="role r2" x="0" y="0" text-anchor="middle">Applied Machine Learning &amp; Python</text>
+    <text class="role r3" x="0" y="0" text-anchor="middle">Full-Stack Web Applications</text>
+    <text class="role r4" x="0" y="0" text-anchor="middle">Cloud, IoT &amp; Security Utilities</text>
+  </g>
+
+  <!-- Clipped neon yellow-cyan hairline sweep -->
+  <rect x="260" y="200.5" width="680" height="1" fill="#21262D" />
+  <g clip-path="url(#nLineClip)">
+    <rect class="sweep" x="0" y="199.5" width="210" height="3" rx="1.5" fill="url(#barNeon)" />
+  </g>
+</svg>

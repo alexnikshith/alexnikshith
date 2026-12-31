@@ -1,10 +1,10 @@
 <!-- GitHub Profile README: alexnikshith -->
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-dark-gold-v2.svg" width="100%" alt="Nikshith Gurram — B.Tech Computer Science Student at Amrita Vishwa Vidyapeetham" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-neon.svg" width="100%" alt="Nikshith Gurram — B.Tech Computer Science Student at Amrita Vishwa Vidyapeetham" /></a>
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D9B14C?style=flat-square&logo=vercel&logoColor=0D1117" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=D9B14C" alt="LinkedIn" /></a>&nbsp;<a href="https://github.com/alexnikshith"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a>&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=D9B14C" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-neon-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-neon-linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-neon-github.svg" height="44" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-neon-email.svg" height="44" alt="Email" /></a>
 </p>
 
 <p align="center">
