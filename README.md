@@ -1,24 +1,21 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" />
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alexnikshith&label=Profile+Views&color=0EA5E9&style=for-the-badge" alt="Profile Views" />
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:nikshithgurram2006@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/github/followers/alexnikshith?label=Followers&color=6366F1&style=for-the-badge&logo=github" alt="GitHub Followers" />
-  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:nikshithgurram2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=alexnikshith&label=Views&color=1E293B&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> &nbsp;·&nbsp;
-  <a href="#focus-areas">Focus Areas</a> &nbsp;·&nbsp;
-  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#about-me">About</a> &nbsp;&bull;&nbsp;
+  <a href="#focus-areas">Focus Areas</a> &nbsp;&bull;&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;&bull;&nbsp;
+  <a href="#featured-projects">Projects</a> &nbsp;&bull;&nbsp;
+  <a href="#github-activity">Activity</a> &nbsp;&bull;&nbsp;
   <a href="#connect-with-me">Connect</a>
 </p>
 
@@ -32,7 +29,8 @@ I'm **Nikshith Gurram**, a **Computer Science student** and **aspiring Data Anal
 
 | | |
 | :--- | :--- |
-| **Role** | Computer Science Student · Aspiring Data Analyst |
+| **Role** | Computer Science Student &middot; Aspiring Data Analyst |
+| **Portfolio** | [nick-portfolio-jade.vercel.app](https://nick-portfolio-jade.vercel.app/) |
 | **Currently Building** | Full-stack web apps, AI/analytics tools, and campus utilities |
 | **Core Interests** | Machine Learning, Data Analytics, Cloud Computing, Cybersecurity, Automation |
 | **Collaboration** | Open to internships, open-source contributions, and technical collaborations |
@@ -109,11 +107,11 @@ I'm **Nikshith Gurram**, a **Computer Science student** and **aspiring Data Anal
 
 ## Featured Projects
 
-Selected public repositories from [@alexnikshith](https://github.com/alexnikshith?tab=repositories):
+Explore my interactive showcase at **[nick-portfolio-jade.vercel.app](https://nick-portfolio-jade.vercel.app/)** or browse selected public repositories below:
 
 | Project | Stack | Overview |
 | :--- | :---: | :--- |
-| [**nicks-vault**](https://github.com/alexnikshith/nicks-vault) | `JavaScript` · `React` | Minimalist, locally encrypted personal password manager powered by the Web Crypto API. |
+| [**nicks-vault**](https://github.com/alexnikshith/nicks-vault) | `JavaScript` &middot; `React` | Minimalist, locally encrypted personal password manager powered by the Web Crypto API. |
 | [**campus-pilot**](https://github.com/alexnikshith/campus-pilot) | `Python` | Python-based campus utility project focused on practical student workflows. |
 | [**CampusFetch**](https://github.com/alexnikshith/CampusFetch) | `TypeScript` | TypeScript application built for streamlined campus workflows. |
 | [**EntityFusion-AI**](https://github.com/alexnikshith/EntityFusion-AI) | `Python` | AI-focused Python project exploring entity processing and fusion. |
@@ -123,9 +121,8 @@ Selected public repositories from [@alexnikshith](https://github.com/alexnikshit
 | [**Healthcare IoT Architecture**](https://github.com/alexnikshith/A-cloud-fog-based-architecture-for-iot-applications-dedicated-to-healthcare) | `Java` | Cloud-fog based architecture for IoT applications dedicated to healthcare. |
 
 <p align="center">
-  <a href="https://github.com/alexnikshith?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore All Repositories" />
-  </a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Visit_Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Portfolio" /></a>
+  <a href="https://github.com/alexnikshith?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore All Repositories" /></a>
 </p>
 
 <p align="center">
@@ -153,15 +150,10 @@ Selected public repositories from [@alexnikshith](https://github.com/alexnikshit
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/alexnikshith">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:nikshithgurram2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/alexnikshith"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:nikshithgurram2006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <br />
