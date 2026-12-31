@@ -1,37 +1,38 @@
 <!-- GitHub Profile README: alexnikshith -->
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-aurora.svg" width="100%" alt="Nikshith Gurram — B.Tech Computer Science Student at Amrita Vishwa Vidyapeetham" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-ng.svg" width="100%" alt="Nikshith Gurram — Engineering scalable systems and applied AI" /></a>
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-aurora-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-aurora-linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-aurora-github.svg" height="44" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-aurora-email.svg" height="44" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-ng-portfolio.svg" height="42" alt="Visit Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-ng-linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-ng-github.svg" height="42" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-ng-email.svg" height="42" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/divider-aurora.svg" width="100%" alt="" />
+  <img src="./assets/divider-ng.svg" width="100%" alt="" />
 </p>
 
 ## About
 
-I'm **Nikshith Gurram**, a **B.Tech Computer Science student at Amrita Vishwa Vidyapeetham** focused on **data analytics, SQL, applied machine learning, and full-stack web development**. I build straightforward software that solves concrete problems — from encrypted personal utilities and campus logistics tools to financial and student performance analytics dashboards.
+I'm **Nikshith Gurram**, a **B.Tech Computer Science & Engineering student at Amrita Vishwa Vidyapeetham (Batch 2023–2027)** based in **Hyderabad, India**. I focus on **full-stack software engineering, SQL & data analytics, and applied machine learning**.
 
 - **Portfolio:** [nick-portfolio-jade.vercel.app](https://nick-portfolio-jade.vercel.app/)
-- **Interests:** Data Analytics, Machine Learning, Cloud & IoT Architecture, Cybersecurity
-- **Looking for:** Internships, real-world data/software projects, and technical collaborations
+- **Experience:** Internship at **Bluestock**
+- **Focus:** SDE & AI/ML · Full-Stack Systems · Data Analytics & SQL
+- **Featured Live App:** [TalentScope AI](https://talentscopeai.vercel.app/)
 - **Email:** [nikshithgurram2006@gmail.com](mailto:nikshithgurram2006@gmail.com)
 
 <p align="center">
-  <img src="./assets/divider-aurora.svg" width="100%" alt="" />
+  <img src="./assets/divider-ng.svg" width="100%" alt="" />
 </p>
 
 ## Selected Projects
 
 | Project | Tech | Description | Links |
 | :--- | :---: | :--- | :---: |
+| **TalentScope AI (HireSense)** | `Next.js` &middot; `AI` | Resume intelligence platform designed to streamline candidate screening and evaluation. | [Code](https://github.com/alexnikshith/HireSense) &middot; [Live](https://talentscopeai.vercel.app/) |
 | **Nick's Vault** | `React` &middot; `Web Crypto` | Zero-knowledge personal password manager with client-side encryption and cloud sync. | [Code](https://github.com/alexnikshith/nicks-vault) &middot; [Live](https://nicksvault.vercel.app) |
 | **PlacementPilot (campus-pilot)** | `Python` | AI-powered placement prep & campus platform with diagnostic assessments, study plans, coding practice, and resume ATS tools. | [Code](https://github.com/alexnikshith/campus-pilot) |
 | **EduAnalytics** | `JavaScript` | Student exam performance analysis SaaS dashboard for tracking and interpreting academic metrics. | [Code](https://github.com/alexnikshith/student-exam-performance-analytics) &middot; [Live](https://eduanalysis.vercel.app/) |
-| **TalentScope AI (HireSense)** | `Next.js` &middot; `AI` | Resume intelligence platform designed to streamline candidate screening and evaluation. | [Code](https://github.com/alexnikshith/HireSense) &middot; [Live](https://talentscopeai.vercel.app/) |
 | **EntityFusion AI** | `Python` | Business entity resolution ML pipeline built for the Amazon ML Challenge 2026. | [Code](https://github.com/alexnikshith/EntityFusion-AI) |
 | **Financial Market Trend & Risk Analysis** | `Jupyter` &middot; `Python` | Business analytics study of major Indian equities covering price trends, volatility, return distributions, and forecasting. | [Code](https://github.com/alexnikshith/Financial-Market-Trend-Risk-Analysis) |
 | **CampusFetch** | `Web App` | Peer-to-peer campus logistics and student marketplace built for Amrita Vishwa Vidyapeetham. | [Code](https://github.com/alexnikshith/CampusFetch) |
@@ -39,33 +40,33 @@ I'm **Nikshith Gurram**, a **B.Tech Computer Science student at Amrita Vishwa Vi
 | **Route Optimizer** | `Java` &middot; `DSA` | Graph-based shortest-path route optimization system. | [Code](https://github.com/alexnikshith/Route-Optimizer) |
 
 <p align="center">
-  <img src="./assets/divider-aurora.svg" width="100%" alt="" />
+  <img src="./assets/divider-ng.svg" width="100%" alt="" />
 </p>
 
 ## Technical Skills
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" /> |
-| **Frontend** | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> |
-| **Backend** | <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> |
-| **Databases** | <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> |
-| **Analytics & Tools** | <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" /> |
+| **Languages** | <img src="https://img.shields.io/badge/Python-0E0E0E?style=flat-square&logo=python&logoColor=F4D35E" alt="Python" /> <img src="https://img.shields.io/badge/SQL-0E0E0E?style=flat-square&logo=postgresql&logoColor=F4D35E" alt="SQL" /> <img src="https://img.shields.io/badge/Java-0E0E0E?style=flat-square&logo=openjdk&logoColor=F4D35E" alt="Java" /> <img src="https://img.shields.io/badge/C-0E0E0E?style=flat-square&logo=c&logoColor=F4D35E" alt="C" /> <img src="https://img.shields.io/badge/Go-0E0E0E?style=flat-square&logo=go&logoColor=F4D35E" alt="Go" /> <img src="https://img.shields.io/badge/JavaScript-0E0E0E?style=flat-square&logo=javascript&logoColor=F4D35E" alt="JavaScript" /> |
+| **Frontend** | <img src="https://img.shields.io/badge/Next.js-0E0E0E?style=flat-square&logo=nextdotjs&logoColor=F4D35E" alt="Next.js" /> <img src="https://img.shields.io/badge/React-0E0E0E?style=flat-square&logo=react&logoColor=F4D35E" alt="React" /> <img src="https://img.shields.io/badge/HTML5-0E0E0E?style=flat-square&logo=html5&logoColor=F4D35E" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0E0E0E?style=flat-square&logo=css3&logoColor=F4D35E" alt="CSS3" /> |
+| **Backend** | <img src="https://img.shields.io/badge/FastAPI-0E0E0E?style=flat-square&logo=fastapi&logoColor=F4D35E" alt="FastAPI" /> <img src="https://img.shields.io/badge/Node.js-0E0E0E?style=flat-square&logo=nodedotjs&logoColor=F4D35E" alt="Node.js" /> <img src="https://img.shields.io/badge/Flask-0E0E0E?style=flat-square&logo=flask&logoColor=F4D35E" alt="Flask" /> |
+| **Databases** | <img src="https://img.shields.io/badge/MySQL-0E0E0E?style=flat-square&logo=mysql&logoColor=F4D35E" alt="MySQL" /> <img src="https://img.shields.io/badge/MongoDB-0E0E0E?style=flat-square&logo=mongodb&logoColor=F4D35E" alt="MongoDB" /> |
+| **Analytics & Tools** | <img src="https://img.shields.io/badge/Tableau-0E0E0E?style=flat-square&logo=tableau&logoColor=F4D35E" alt="Tableau" /> <img src="https://img.shields.io/badge/Jupyter-0E0E0E?style=flat-square&logo=jupyter&logoColor=F4D35E" alt="Jupyter" /> <img src="https://img.shields.io/badge/Docker-0E0E0E?style=flat-square&logo=docker&logoColor=F4D35E" alt="Docker" /> <img src="https://img.shields.io/badge/Git-0E0E0E?style=flat-square&logo=git&logoColor=F4D35E" alt="Git" /> <img src="https://img.shields.io/badge/VS_Code-0E0E0E?style=flat-square&logo=visualstudiocode&logoColor=F4D35E" alt="VS Code" /> |
 
 <p align="center">
-  <img src="./assets/divider-aurora.svg" width="100%" alt="" />
+  <img src="./assets/divider-ng.svg" width="100%" alt="" />
 </p>
 
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=38BDF8&currStreakLabel=C084FC&sideLabels=94A3B8&dates=64748B&currStreakNum=F1F5F9&sideNums=F1F5F9" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=default&hide_border=false&border=E4DEC9&background=FBF8F1&ring=F4D35E&fire=F4D35E&currStreakLabel=0E0E0E&sideLabels=52504A&dates=78756E&currStreakNum=0E0E0E&sideNums=0E0E0E" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&bg_color=0D1117&color=94A3B8&line=818CF8&point=38BDF8&area=true&area_color=1E1B4B&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&bg_color=FBF8F1&color=0E0E0E&line=F4D35E&point=0E0E0E&area=true&area_color=F4D35E&hide_border=false" width="100%" alt="GitHub Activity Graph" />
 </p>
 
 <p align="center">
-  <img src="./assets/footer-aurora.svg" width="100%" alt="Technology becomes powerful when it solves real-world problems." />
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/footer-ng.svg" width="100%" alt="Nikshith Gurram — Hyderabad, IN — nick-portfolio-jade.vercel.app" /></a>
 </p>

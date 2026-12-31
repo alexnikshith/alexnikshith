@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="42" viewBox="0 0 174 42" role="img" aria-label="Portfolio">
+  <defs>
+    <linearGradient id="ngSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="ngpClip">
+      <rect x="0" y="0" width="174" height="42" rx="10" />
+    </clipPath>
+  </defs>
+  <style>
+    .nudge { animation: goR 1.8s ease-in-out infinite alternate; }
+    @keyframes goR {
+      from { transform: translateX(0px); }
+      to { transform: translateX(3px); }
+    }
+  </style>
+  <g clip-path="url(#ngpClip)">
+    <rect width="174" height="42" rx="10" fill="#F4D35E" />
+    <rect x="-70" y="0" width="60" height="42" fill="url(#ngSheen)">
+      <animate attributeName="x" from="-70" to="200" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+    <text x="76" y="26" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0E0E0E">Visit Portfolio</text>
+    <g class="nudge">
+      <path d="M136 21 H146 M142 17 L146 21 L142 25" fill="none" stroke="#0E0E0E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="172.5" height="40.5" rx="9.5" fill="none" stroke="#0E0E0E" stroke-width="1.2" />
+</svg>
