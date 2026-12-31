@@ -1,3 +1,4 @@
+<!-- GitHub Profile README: alexnikshith -->
 <p align="center">
   <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-wyb.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" /></a>
 </p>
