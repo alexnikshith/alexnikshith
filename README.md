@@ -1,10 +1,10 @@
 <!-- GitHub Profile README: alexnikshith -->
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-wyb.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-wyb-v2.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" /></a>
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin-wyb.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github-wyb.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email-wyb.svg" height="40" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb-v2.svg" height="42" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin-wyb.svg" height="42" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github-wyb.svg" height="42" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email-wyb-v2.svg" height="42" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -115,7 +115,7 @@ Explore my interactive showcase at **[nick-portfolio-jade.vercel.app](https://ni
 | [**Healthcare IoT Architecture**](https://github.com/alexnikshith/A-cloud-fog-based-architecture-for-iot-applications-dedicated-to-healthcare) | `Java` | Cloud-fog based architecture for IoT applications dedicated to healthcare. |
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb.svg" height="40" alt="Visit Portfolio" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith?tab=repositories"><img src="./assets/btn-github-wyb.svg" height="40" alt="Explore All Repositories" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb-v2.svg" height="42" alt="Visit Portfolio" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith?tab=repositories"><img src="./assets/btn-github-wyb.svg" height="42" alt="Explore All Repositories" /></a>
 </p>
 
 <p align="center">
@@ -143,7 +143,7 @@ Explore my interactive showcase at **[nick-portfolio-jade.vercel.app](https://ni
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin-wyb.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github-wyb.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email-wyb.svg" height="40" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb-v2.svg" height="42" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin-wyb.svg" height="42" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github-wyb.svg" height="42" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email-wyb-v2.svg" height="42" alt="Email" /></a>
 </p>
 
 <br />
