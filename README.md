@@ -1,13 +1,10 @@
 <!-- GitHub Profile README: alexnikshith -->
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-dark-gold.svg" width="100%" alt="Nikshith Gurram — B.Tech Computer Science Student at Amrita Vishwa Vidyapeetham" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-dark-gold-v2.svg" width="100%" alt="Nikshith Gurram — B.Tech Computer Science Student at Amrita Vishwa Vidyapeetham" /></a>
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-nick--portfolio--jade.vercel.app-FACC15?style=flat-square&logo=vercel&logoColor=FACC15&labelColor=0D1117" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square&logo=linkedin&logoColor=FACC15&labelColor=0D1117" alt="LinkedIn" /></a>
-  <a href="https://github.com/alexnikshith"><img src="https://img.shields.io/badge/GitHub-alexnikshith-161B22?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=0D1117" alt="GitHub" /></a>
-  <a href="mailto:nikshithgurram2006@gmail.com"><img src="https://img.shields.io/badge/Email-nikshithgurram2006%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=FACC15&labelColor=0D1117" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D9B14C?style=flat-square&logo=vercel&logoColor=0D1117" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=D9B14C" alt="LinkedIn" /></a>&nbsp;<a href="https://github.com/alexnikshith"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a>&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=D9B14C" alt="Email" /></a>
 </p>
 
 <p align="center">
