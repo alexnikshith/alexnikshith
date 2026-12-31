@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="168" height="44" viewBox="0 0 168 44" role="img" aria-label="Portfolio">
   <defs>
-    <linearGradient id="nyBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FDE047" />
-      <stop offset="100%" stop-color="#EAB308" />
+    <linearGradient id="mSilv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#CBD5E1" />
     </linearGradient>
-    <linearGradient id="nySheen" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="mSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.65" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
-    <clipPath id="chamfP">
+    <clipPath id="chamfMP">
       <polygon points="14,2 166,2 166,30 154,42 2,42 2,14" />
     </clipPath>
   </defs>
@@ -20,12 +20,11 @@
       to { transform: translate(2.2px, -2.2px); }
     }
   </style>
-  <g clip-path="url(#chamfP)">
-    <rect width="168" height="44" fill="url(#nyBg)" />
-    <rect x="-70" y="0" width="60" height="44" fill="url(#nySheen)">
-      <animate attributeName="x" from="-70" to="195" dur="3.4s" repeatCount="indefinite" />
+  <g clip-path="url(#chamfMP)">
+    <rect width="168" height="44" fill="url(#mSilv)" />
+    <rect x="-70" y="0" width="60" height="44" fill="url(#mSheen)">
+      <animate attributeName="x" from="-70" to="195" dur="3.6s" repeatCount="indefinite" />
     </rect>
-    <!-- Globe icon -->
     <circle cx="32" cy="22" r="7.5" fill="none" stroke="#0D1117" stroke-width="1.8" />
     <ellipse cx="32" cy="22" rx="3.3" ry="7.5" fill="none" stroke="#0D1117" stroke-width="1.4" />
     <line x1="24.5" y1="22" x2="39.5" y2="22" stroke="#0D1117" stroke-width="1.4" />
@@ -34,5 +33,5 @@
       <path d="M135 25.5 L142 18.5 M137 18.5 H142 V23.5" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
     </g>
   </g>
-  <polygon points="14,2 166,2 166,30 154,42 2,42 2,14" fill="none" stroke="#FDE047" stroke-width="1.6" />
+  <polygon points="14,2 166,2 166,30 154,42 2,42 2,14" fill="none" stroke="#E2E8F0" stroke-width="1.5" />
 </svg>
