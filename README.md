@@ -1,10 +1,10 @@
 <!-- GitHub Profile README: alexnikshith -->
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-ng.svg" width="100%" alt="Nikshith Gurram — Engineering scalable systems and applied AI" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-ng-v2.svg" width="100%" alt="Nikshith Gurram — B.Tech CSE Student at Amrita Vishwa Vidyapeetham" /></a>
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-ng-portfolio.svg" height="42" alt="Visit Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-ng-linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-ng-github.svg" height="42" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-ng-email.svg" height="42" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-ng2-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-ng2-linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-ng2-github.svg" height="44" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-ng2-email.svg" height="44" alt="Email" /></a>
 </p>
 
 <p align="center">
