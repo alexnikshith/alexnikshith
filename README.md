@@ -1,26 +1,19 @@
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-light.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" /></a>
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:nikshithgurram2006@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/github/followers/alexnikshith?label=Followers&color=6366F1&style=for-the-badge&logo=github" alt="GitHub Followers" />
-  <img src="https://komarev.com/ghpvc/?username=alexnikshith&label=Views&color=1E293B&style=for-the-badge" alt="Profile Views" />
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> &nbsp;&bull;&nbsp;
-  <a href="#focus-areas">Focus Areas</a> &nbsp;&bull;&nbsp;
-  <a href="#tech-stack">Tech Stack</a> &nbsp;&bull;&nbsp;
-  <a href="#featured-projects">Projects</a> &nbsp;&bull;&nbsp;
-  <a href="#github-activity">Activity</a> &nbsp;&bull;&nbsp;
-  <a href="#connect-with-me">Connect</a>
+  <img src="https://img.shields.io/github/followers/alexnikshith?label=followers&color=6366F1&labelColor=F1F5F9&style=flat-square&logo=github&logoColor=0F172A" alt="GitHub Followers" />
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=alexnikshith&label=profile+views&color=0284C7&style=flat-square" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-light.svg" width="100%" alt="" />
 </p>
 
 ## About Me
@@ -37,7 +30,7 @@ I'm **Nikshith Gurram**, a **Computer Science student** and **aspiring Data Anal
 | **Contact** | [nikshithgurram2006@gmail.com](mailto:nikshithgurram2006@gmail.com) |
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-light.svg" width="100%" alt="" />
 </p>
 
 ## Focus Areas
@@ -50,7 +43,7 @@ I'm **Nikshith Gurram**, a **Computer Science student** and **aspiring Data Anal
 | **Cloud, IoT & Automation** | Containerized workflows, cloud/fog architecture exploration, and practical scripting |
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-light.svg" width="100%" alt="" />
 </p>
 
 ## Tech Stack
@@ -59,50 +52,50 @@ I'm **Nikshith Gurram**, a **Computer Science student** and **aspiring Data Anal
   <tr>
     <td align="center" width="170"><strong>Languages</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
     </td>
   </tr>
   <tr>
     <td align="center"><strong>Frontend</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
     </td>
   </tr>
   <tr>
     <td align="center"><strong>Backend</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
     </td>
   </tr>
   <tr>
     <td align="center"><strong>Databases</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
     </td>
   </tr>
   <tr>
     <td align="center"><strong>Tools &amp; Analytics</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-light.svg" width="100%" alt="" />
 </p>
 
 ## Featured Projects
@@ -121,26 +114,25 @@ Explore my interactive showcase at **[nick-portfolio-jade.vercel.app](https://ni
 | [**Healthcare IoT Architecture**](https://github.com/alexnikshith/A-cloud-fog-based-architecture-for-iot-applications-dedicated-to-healthcare) | `Java` | Cloud-fog based architecture for IoT applications dedicated to healthcare. |
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Visit_Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Portfolio" /></a>
-  <a href="https://github.com/alexnikshith?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore All Repositories" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio.svg" height="40" alt="Visit Portfolio" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith?tab=repositories"><img src="./assets/btn-github.svg" height="40" alt="Explore All Repositories" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-light.svg" width="100%" alt="" />
 </p>
 
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=default&hide_border=true&background=F8FAFC&ring=4F46E5&fire=0284C7&currStreakLabel=4F46E5&sideLabels=475569&dates=64748B&currStreakNum=0F172A&sideNums=0F172A" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&theme=tokyo-night&bg_color=0F172A&color=CBD5E1&line=38BDF8&point=C084FC&area=true&area_color=1E293B&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&bg_color=F8FAFC&color=334155&line=4F46E5&point=0284C7&area=true&area_color=C7D2FE&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-light.svg" width="100%" alt="" />
 </p>
 
 ## Connect With Me
@@ -150,14 +142,11 @@ Explore my interactive showcase at **[nick-portfolio-jade.vercel.app](https://ni
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/alexnikshith"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:nikshithgurram2006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Technology becomes powerful when it solves real-world problems." />
+  <img src="./assets/footer-light.svg" width="100%" alt="Technology becomes powerful when it solves real-world problems." />
 </p>

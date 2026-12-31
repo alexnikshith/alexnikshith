@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="Footer — Technology becomes powerful when it solves real-world problems">
+  <defs>
+    <linearGradient id="lfbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="lw1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#C7D2FE" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#E9D5FF" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="lw2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#BAE6FD" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#C7D2FE" stop-opacity="0.45" />
+    </linearGradient>
+    <clipPath id="lfClip">
+      <rect x="0" y="0" width="1200" height="128" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#lfClip)">
+    <rect width="1200" height="128" fill="url(#lfbg)" />
+    <path fill="url(#lw1)">
+      <animate attributeName="d" dur="8.5s" repeatCount="indefinite"
+        values="M0,78 C220,40 420,114 660,72 C900,32 1040,98 1200,66 L1200,128 L0,128 Z;
+                M0,62 C260,110 480,36 720,82 C940,120 1080,48 1200,74 L1200,128 L0,128 Z;
+                M0,78 C220,40 420,114 660,72 C900,32 1040,98 1200,66 L1200,128 L0,128 Z" />
+    </path>
+    <path fill="url(#lw2)">
+      <animate attributeName="d" dur="10.5s" repeatCount="indefinite"
+        values="M0,88 C300,120 520,46 780,90 C1000,124 1110,58 1200,82 L1200,128 L0,128 Z;
+                M0,74 C240,42 460,118 740,76 C960,44 1090,108 1200,68 L1200,128 L0,128 Z;
+                M0,88 C300,120 520,46 780,90 C1000,124 1110,58 1200,82 L1200,128 L0,128 Z" />
+    </path>
+    <text x="600" y="48" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">
+      &#8220;Technology becomes powerful when it solves real-world problems.&#8221;
+    </text>
+    <text x="600" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#475569">
+      Nikshith Gurram &#183; @alexnikshith &#183; nick-portfolio-jade.vercel.app
+    </text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="126.5" rx="17.5" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
+</svg>
