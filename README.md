@@ -1,127 +1,171 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Nikshith;Computer+Science+Student;Aspiring+Data+Analyst;Build+Tech+Sol's+4+Real+World+probs" alt="Typing SVG" />
-</h1>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alexnikshith&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/alexnikshith?label=Followers&style=social" alt="GitHub Followers" />
-</p>  
-
-<p align="center">
-  <em>Creating solutions for real world problems using modern technologies</em>
+  <img src="./assets/hero.svg" width="100%" alt="Nikshith Gurram — Computer Science Student & Aspiring Data Analyst" />
 </p>
 
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=alexnikshith&label=Profile+Views&color=0EA5E9&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/alexnikshith?label=Followers&color=6366F1&style=for-the-badge&logo=github" alt="GitHub Followers" />
+  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:nikshithgurram2006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-# 👨‍💻 About Me
+<p align="center">
+  <a href="#about-me">About</a> &nbsp;·&nbsp;
+  <a href="#focus-areas">Focus Areas</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#connect-with-me">Connect</a>
+</p>
 
-I am a **Computer Science student** passionate about building **technology-driven solutions for real-world problems**.  
-I enjoy exploring **Machine Learning, Data Analytics, Cloud Computing, and Cybersecurity**, and I continuously work on improving my skills by building practical projects.
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-**What I Do:**
+## About Me
 
-- 🚀 Build applications using **modern technologies**
-- 🧠 Interested in **Machine Learning and Data Analytics**
-- ☁️ Exploring **Cloud Computing and DevOps**
-- 🔐 Learning about **Cybersecurity**
-- 📫 Reach me at: **nikshithgurram2006@gmail.com**
+I'm **Nikshith Gurram**, a **Computer Science student** and **aspiring Data Analyst** focused on building practical, reliable software for real-world problems. I enjoy moving across the stack — from data analysis and machine learning workflows to clean web interfaces, security-minded utilities, and automation tools.
 
----
+| | |
+| :--- | :--- |
+| **Role** | Computer Science Student · Aspiring Data Analyst |
+| **Currently Building** | Full-stack web apps, AI/analytics tools, and campus utilities |
+| **Core Interests** | Machine Learning, Data Analytics, Cloud Computing, Cybersecurity, Automation |
+| **Collaboration** | Open to internships, open-source contributions, and technical collaborations |
+| **Contact** | [nikshithgurram2006@gmail.com](mailto:nikshithgurram2006@gmail.com) |
 
-# 🛠️ Tech Stack
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-<div align="center">
+## Focus Areas
 
-### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+| Domain | What I Work On |
+| :--- | :--- |
+| **Data & Machine Learning** | Exploratory data analysis, risk & trend modeling, analytics dashboards, and applied AI workflows |
+| **Full-Stack Engineering** | Responsive interfaces in React & TypeScript paired with Python, Flask, and Node.js backends |
+| **Security & Systems** | Client-side encryption utilities, secure portals, and foundational systems architecture |
+| **Cloud, IoT & Automation** | Containerized workflows, cloud/fog architecture exploration, and practical scripting |
 
-### 🎨 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+## Tech Stack
 
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+<table align="center">
+  <tr>
+    <td align="center" width="170"><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Frontend</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Backend</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Databases</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Tools &amp; Analytics</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+    </td>
+  </tr>
+</table>
 
-### ⚙️ Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-007ACC?style=for-the-badge&logo=Tableau&logoColor=white)
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-</div>
+## Featured Projects
 
----
+Selected public repositories from [@alexnikshith](https://github.com/alexnikshith?tab=repositories):
 
-# 🚀 Projects
+| Project | Stack | Overview |
+| :--- | :---: | :--- |
+| [**nicks-vault**](https://github.com/alexnikshith/nicks-vault) | `JavaScript` · `React` | Minimalist, locally encrypted personal password manager powered by the Web Crypto API. |
+| [**campus-pilot**](https://github.com/alexnikshith/campus-pilot) | `Python` | Python-based campus utility project focused on practical student workflows. |
+| [**CampusFetch**](https://github.com/alexnikshith/CampusFetch) | `TypeScript` | TypeScript application built for streamlined campus workflows. |
+| [**EntityFusion-AI**](https://github.com/alexnikshith/EntityFusion-AI) | `Python` | AI-focused Python project exploring entity processing and fusion. |
+| [**HireSense**](https://github.com/alexnikshith/HireSense) | `TypeScript` | TypeScript web application tailored to hiring and evaluation workflows. |
+| [**student-exam-performance-analytics**](https://github.com/alexnikshith/student-exam-performance-analytics) | `JavaScript` | Analytics project centered on student exam performance insights. |
+| [**Financial-Market-Trend-Risk-Analysis**](https://github.com/alexnikshith/Financial-Market-Trend-Risk-Analysis) | `Jupyter Notebook` | Data analysis notebook studying financial market trends and risk. |
+| [**Healthcare IoT Architecture**](https://github.com/alexnikshith/A-cloud-fog-based-architecture-for-iot-applications-dedicated-to-healthcare) | `Java` | Cloud-fog based architecture for IoT applications dedicated to healthcare. |
 
-Here are some of my projects. Check out my GitHub for more.
+<p align="center">
+  <a href="https://github.com/alexnikshith?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore All Repositories" />
+  </a>
+</p>
 
-🔗 **GitHub Repository:**  
-https://github.com/alexnikshith
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-*(Projects automatically update as I build more solutions.)*
+## GitHub Activity
 
----
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
+</p>
 
-## 📊 GitHub Statistics
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&theme=tokyo-night&bg_color=0F172A&color=CBD5E1&line=38BDF8&point=C084FC&area=true&area_color=1E293B&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=tokyonight" />
+## Connect With Me
 
-</div>
+<p align="center">
+  I enjoy solving algorithm problems, building automation tools, and collaborating on thoughtful projects.
+</p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/alexnikshith">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:nikshithgurram2006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-# 📈 Contribution Graph
+<br />
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&theme=tokyo-night" />
-
-</div>
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikshith-gurram-04027b1b7/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alexnikshith)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikshithgurram2006@gmail.com)
-
-</div>
-
----
-
-# 💡 Interests
-
-- Machine Learning
-- Data Analytics
-- Cloud Computing
-- Cybersecurity
-- Automation Tools
-
----
-
-# 🧠 Fun Fact
-
-> I enjoy solving algorithm problems and building automation tools.
-
----
-
-<div align="center">
-
-### ⭐ *“Technology becomes powerful when it solves real-world problems.”*
-
-</div>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Technology becomes powerful when it solves real-world problems." />
+</p>
