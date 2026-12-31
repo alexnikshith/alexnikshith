@@ -1,6 +1,6 @@
 <!-- GitHub Profile README: alexnikshith -->
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-ng-v2.svg" width="100%" alt="Nikshith Gurram — B.Tech CSE Student at Amrita Vishwa Vidyapeetham" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-ng-v3.svg" width="100%" alt="Nikshith Gurram — B.Tech CSE Student at Amrita Vishwa Vidyapeetham" /></a>
 </p>
 
 <p align="center">

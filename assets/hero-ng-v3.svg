@@ -12,8 +12,16 @@
       <stop offset="50%" stop-color="#F4D35E" stop-opacity="1" />
       <stop offset="100%" stop-color="#F4D35E" stop-opacity="0" />
     </linearGradient>
-    <clipPath id="ng2Clip">
+    <linearGradient id="hlSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="ng3Clip">
       <rect x="0" y="0" width="1200" height="226" rx="20" />
+    </clipPath>
+    <clipPath id="gurramClip">
+      <rect x="606" y="76" width="218" height="58" rx="12" />
     </clipPath>
     <clipPath id="mgLineClip">
       <rect x="260" y="194" width="680" height="6" />
@@ -49,6 +57,7 @@
     .r4 { animation-delay: 9s; }
     .halo { animation: breathe 6.5s ease-in-out infinite alternate; }
     .sweep { animation: barRun 4.5s linear infinite; }
+    .hlSweep { animation: sheenRun 4.5s ease-in-out infinite; }
     .tickPulse { animation: blinkSoft 3s ease-in-out infinite; }
     @keyframes breathe {
       from { opacity: 0.65; }
@@ -57,6 +66,10 @@
     @keyframes barRun {
       0% { transform: translateX(60px); }
       100% { transform: translateX(960px); }
+    }
+    @keyframes sheenRun {
+      0% { transform: translateX(520px); }
+      55%, 100% { transform: translateX(860px); }
     }
     @keyframes blinkSoft {
       0%, 100% { opacity: 0.85; }
@@ -71,7 +84,7 @@
     }
   </style>
 
-  <g clip-path="url(#ng2Clip)">
+  <g clip-path="url(#ng3Clip)">
     <!-- Warm cream canvas + subtle graph paper -->
     <rect width="1200" height="226" fill="#FBF8F1" />
     <rect width="1200" height="226" fill="url(#softCreamGrid)" />
@@ -89,15 +102,18 @@
       <path d="M250,158 L250,174 L266,174" />
     </g>
 
-    <!-- Original Centered Typography -->
-    <text class="eyebrow" x="600" y="60" text-anchor="middle">B.TECH CSE &#183; AMRITA VISHWA VIDYAPEETHAM &#183; HYDERABAD</text>
+    <!-- Centered Eyebrow -->
+    <text class="eyebrow" x="600" y="58" text-anchor="middle">B.TECH CSE &#183; AMRITA VISHWA VIDYAPEETHAM &#183; HYDERABAD</text>
 
-    <!-- Marigold underline accent behind last name -->
-    <rect x="610" y="122" width="212" height="10" rx="5" fill="#F4D35E" opacity="0.95" />
+    <!-- Marigold highlight pill behind "Gurram" -->
+    <rect x="606" y="76" width="218" height="58" rx="12" fill="#F4D35E" />
+    <g clip-path="url(#gurramClip)">
+      <rect class="hlSweep" x="0" y="76" width="76" height="58" fill="url(#hlSheen)" />
+    </g>
     <text class="name" x="600" y="122" text-anchor="middle">Nikshith Gurram</text>
 
     <!-- Rotating Focus Line -->
-    <g transform="translate(600, 162)">
+    <g transform="translate(600, 164)">
       <text class="role r1" x="0" y="0" text-anchor="middle">Full-Stack Web Applications</text>
       <text class="role r2" x="0" y="0" text-anchor="middle">Data Analytics, SQL &amp; Visualization</text>
       <text class="role r3" x="0" y="0" text-anchor="middle">Applied Machine Learning &amp; Python</text>
