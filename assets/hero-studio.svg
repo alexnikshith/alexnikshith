@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-label="Nikshith Gurram — B.Tech CSE Student at Amrita Vishwa Vidyapeetham">
+  <defs>
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="45%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#FEF3C7" />
+    </linearGradient>
+
+    <linearGradient id="ribbon1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0.08" />
+    </linearGradient>
+
+    <linearGradient id="ribbon2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#FEF08A" stop-opacity="0.05" />
+    </linearGradient>
+
+    <linearGradient id="darkEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0A0A" stop-opacity="0.92" />
+      <stop offset="50%" stop-color="#262626" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0.92" />
+    </linearGradient>
+
+    <linearGradient id="shimmerGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FACC15" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="sClip">
+      <rect x="0" y="0" width="1200" height="268" rx="22" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      fill: #525252;
+    }
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 56px;
+      font-weight: 900;
+      fill: #0A0A0A;
+      letter-spacing: -0.03em;
+    }
+    .role {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      font-size: 19px;
+      font-weight: 600;
+      fill: #262626;
+      opacity: 0;
+      animation: roleFade 12s infinite;
+    }
+    .r1 { animation-delay: 0s; }
+    .r2 { animation-delay: 3s; }
+    .r3 { animation-delay: 6s; }
+    .r4 { animation-delay: 9s; }
+    .sublink {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      fill: #FDE047;
+    }
+    .waveA {
+      animation: driftWave 9s ease-in-out infinite alternate;
+    }
+    .waveB {
+      animation: driftWave 11s ease-in-out infinite alternate-reverse;
+    }
+    .barAnim {
+      animation: slideBar 5s linear infinite;
+    }
+    .linePulse {
+      animation: pulseW 3.6s ease-in-out infinite alternate;
+    }
+    @keyframes driftWave {
+      from { transform: translateX(-18px); }
+      to { transform: translateX(18px); }
+    }
+    @keyframes slideBar {
+      0% { transform: translateX(-340px); }
+      100% { transform: translateX(1240px); }
+    }
+    @keyframes pulseW {
+      from { opacity: 0.72; }
+      to { opacity: 1; }
+    }
+    @keyframes roleFade {
+      0% { opacity: 0; transform: translateY(6px); }
+      6% { opacity: 1; transform: translateY(0px); }
+      21% { opacity: 1; transform: translateY(0px); }
+      27% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 0; transform: translateY(-6px); }
+    }
+  </style>
+
+  <g clip-path="url(#sClip)">
+    <!-- Warm White to Soft Gold Background -->
+    <rect width="1200" height="268" fill="url(#bgMain)" />
+
+    <!-- Smooth Organic Layered Background Shapes -->
+    <path class="waveA" d="M-40,190 C210,120 420,250 700,175 C940,110 1090,210 1240,150 L1240,280 L-40,280 Z" fill="url(#ribbon1)" />
+    <path class="waveB" d="M-40,0 L420,0 C310,95 160,125 -40,155 Z" fill="url(#ribbon2)" />
+    <path class="waveA" d="M840,0 L1240,0 L1240,120 C1100,98 960,65 840,0 Z" fill="url(#ribbon1)" />
+
+    <!-- Crisp Top & Bottom Accent Lines -->
+    <rect x="0" y="0" width="1200" height="4.5" fill="url(#darkEdge)" />
+    <rect class="barAnim" x="0" y="0" width="280" height="4.5" fill="url(#shimmerGold)" />
+    <rect x="0" y="263.5" width="1200" height="4.5" fill="url(#darkEdge)" />
+
+    <!-- Subtle Vertical Framing Marks -->
+    <rect x="44" y="42" width="3" height="24" rx="1.5" fill="#0A0A0A" opacity="0.22" />
+    <rect x="44" y="72" width="3" height="12" rx="1.5" fill="#EAB308" />
+    <rect x="1153" y="202" width="3" height="24" rx="1.5" fill="#0A0A0A" opacity="0.22" />
+    <rect x="1153" y="184" width="3" height="12" rx="1.5" fill="#EAB308" />
+
+    <!-- Clean Centered Editorial Layout -->
+    <text class="eyebrow" x="600" y="64" text-anchor="middle">B.TECH COMPUTER SCIENCE  &#183;  AMRITA VISHWA VIDYAPEETHAM</text>
+
+    <text class="name" x="600" y="132" text-anchor="middle">Nikshith Gurram</text>
+
+    <!-- Crisp Yellow Accent Bar -->
+    <rect class="linePulse" x="546" y="148" width="108" height="4.5" rx="2.25" fill="#FACC15" />
+
+    <!-- Rotating Focus Subtitle -->
+    <g transform="translate(600, 188)">
+      <text class="role r1" x="0" y="0" text-anchor="middle">Data Analytics, SQL &amp; Visualization</text>
+      <text class="role r2" x="0" y="0" text-anchor="middle">Applied Machine Learning &amp; Python</text>
+      <text class="role r3" x="0" y="0" text-anchor="middle">Full-Stack Web Applications</text>
+      <text class="role r4" x="0" y="0" text-anchor="middle">Cloud, IoT &amp; Security Utilities</text>
+    </g>
+
+    <!-- Minimal Portfolio Link Line -->
+    <g transform="translate(600, 224)">
+      <rect x="-126" y="-16" width="252" height="26" rx="13" fill="#0A0A0A" />
+      <text class="sublink" x="0" y="1" text-anchor="middle" fill="#FDE047">&#8599; nick-portfolio-jade.vercel.app</text>
+    </g>
+  </g>
+
+  <!-- Crisp Border -->
+  <rect x="1" y="1" width="1198" height="266" rx="21" fill="none" stroke="#0A0A0A" stroke-width="1.8" />
+</svg>
