@@ -1,19 +1,22 @@
 <!-- GitHub Profile README: alexnikshith -->
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-studio.svg" width="100%" alt="Nikshith Gurram — B.Tech Computer Science Student at Amrita Vishwa Vidyapeetham" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/hero-dark-gold.svg" width="100%" alt="Nikshith Gurram — B.Tech Computer Science Student at Amrita Vishwa Vidyapeetham" /></a>
 </p>
 
 <p align="center">
-  <a href="https://nick-portfolio-jade.vercel.app/"><img src="./assets/btn-portfolio-wyb-v2.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="./assets/btn-linkedin-wyb.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/alexnikshith"><img src="./assets/btn-github-wyb.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="mailto:nikshithgurram2006@gmail.com"><img src="./assets/btn-email-wyb-v2.svg" height="40" alt="Email" /></a>
+  <a href="https://nick-portfolio-jade.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-nick--portfolio--jade.vercel.app-FACC15?style=flat-square&logo=vercel&logoColor=FACC15&labelColor=0D1117" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nikshith-gurram-04027b1b7/"><img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square&logo=linkedin&logoColor=FACC15&labelColor=0D1117" alt="LinkedIn" /></a>
+  <a href="https://github.com/alexnikshith"><img src="https://img.shields.io/badge/GitHub-alexnikshith-161B22?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=0D1117" alt="GitHub" /></a>
+  <a href="mailto:nikshithgurram2006@gmail.com"><img src="https://img.shields.io/badge/Email-nikshithgurram2006%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=FACC15&labelColor=0D1117" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
+  <img src="./assets/divider-dark-gold.svg" width="100%" alt="" />
 </p>
 
 ## About
 
-I'm **Nikshith Gurram**, a **B.Tech Computer Science student at Amrita Vishwa Vidyapeetham** focused on **data analytics, SQL, applied machine learning, and full-stack web development**. I like building straightforward software that solves concrete problems — from encrypted personal utilities and campus logistics tools to financial and student performance analytics dashboards.
+I'm **Nikshith Gurram**, a **B.Tech Computer Science student at Amrita Vishwa Vidyapeetham** focused on **data analytics, SQL, applied machine learning, and full-stack web development**. I build straightforward software that solves concrete problems — from encrypted personal utilities and campus logistics tools to financial and student performance analytics dashboards.
 
 - **Portfolio:** [nick-portfolio-jade.vercel.app](https://nick-portfolio-jade.vercel.app/)
 - **Interests:** Data Analytics, Machine Learning, Cloud & IoT Architecture, Cybersecurity
@@ -21,7 +24,7 @@ I'm **Nikshith Gurram**, a **B.Tech Computer Science student at Amrita Vishwa Vi
 - **Email:** [nikshithgurram2006@gmail.com](mailto:nikshithgurram2006@gmail.com)
 
 <p align="center">
-  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
+  <img src="./assets/divider-dark-gold.svg" width="100%" alt="" />
 </p>
 
 ## Selected Projects
@@ -39,7 +42,7 @@ I'm **Nikshith Gurram**, a **B.Tech Computer Science student at Amrita Vishwa Vi
 | **Route Optimizer** | `Java` &middot; `DSA` | Graph-based shortest-path route optimization system. | [Code](https://github.com/alexnikshith/Route-Optimizer) |
 
 <p align="center">
-  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
+  <img src="./assets/divider-dark-gold.svg" width="100%" alt="" />
 </p>
 
 ## Technical Skills
@@ -53,19 +56,19 @@ I'm **Nikshith Gurram**, a **B.Tech Computer Science student at Amrita Vishwa Vi
 | **Analytics & Tools** | <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" /> |
 
 <p align="center">
-  <img src="./assets/divider-wyb.svg" width="100%" alt="" />
+  <img src="./assets/divider-dark-gold.svg" width="100%" alt="" />
 </p>
 
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=default&hide_border=false&border=0A0A0A&background=FFFFFF&ring=EAB308&fire=EAB308&currStreakLabel=0A0A0A&sideLabels=404040&dates=525252&currStreakNum=0A0A0A&sideNums=0A0A0A" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexnikshith&theme=dark&hide_border=true&background=0D1117&ring=FACC15&fire=FACC15&currStreakLabel=FACC15&sideLabels=8B949E&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&bg_color=FFFFFF&color=0A0A0A&line=EAB308&point=0A0A0A&area=true&area_color=FEF08A&hide_border=false" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexnikshith&bg_color=0D1117&color=E6EDF3&line=FACC15&point=FFFFFF&area=true&area_color=FACC15&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 </p>
 
 <p align="center">
-  <img src="./assets/footer-wyb.svg" width="100%" alt="Technology becomes powerful when it solves real-world problems." />
+  <img src="./assets/footer-dark-gold.svg" width="100%" alt="Technology becomes powerful when it solves real-world problems." />
 </p>
